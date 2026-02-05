@@ -3,7 +3,7 @@ A repository to document my Java learning journey
 # CIST4B1 Advanced Java
 
 ## About Me
-My name is Daniel Arango, and I am currently learning Advanced Java. I am interested in improving my programming skills and understanding how Java is used to build real-world applications.
+My name is Ruth Benalcazar, and I am currently learning Advanced Java. I am interested in improving my programming skills and understanding how Java is used to build real-world applications.
 
 ## Goals for This Course
 - Strengthen my understanding of Java data structures
